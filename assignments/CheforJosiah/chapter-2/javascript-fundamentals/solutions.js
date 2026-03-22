@@ -101,11 +101,10 @@ if (0) console.log("no");       // Doesn't print
 
 // Exercise 5: Working with Objects
 
-// Create object
 const user = {
   name: "Josiah",
   age: 25,
-  email: "josiah@example.com",
+  email: "josiahchefor@gmail.com",
   greet() {
     return `Hello, ${this.name}`;
   }
@@ -118,7 +117,7 @@ console.log(user["age"]);
 // Modify properties
 user.age = 26;
 user.phone = "650810537";
-user.role = "admin"; // Add new property
+user.role = "admin";
 
 // Delete property
 delete user.phone;
